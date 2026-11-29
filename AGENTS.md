@@ -111,6 +111,7 @@ routing, docs, copy, tests, styling and microsites.
 
 ### Slack is for humans
 - Slack is mainly for the human team. Keep bot posts short (3 lines max), plain English, no logs or long technical detail (put that in the PR or issue and link it).
+- In `#alerts` and `#activity-unblock` (`#unblock-queue`): at most 3 short lines, plain English. The first line is the outcome (fixed / not fixed, by what, or the next owner and when). No attempt narration. Close every thread you post in with a one-line result.
 - Before posting, find the existing thread for that task, alert or PR and reply there. Do not start a new top-level post for something that already has a thread.
 - Every thread you start must end with a closing line from you: fixed and live, or closed with a reason.
 - Post only on a state change: needs a GO, blocked on a named human, merged and live, reverted, or closed. Never post "still waiting", "noted", "on me", "re-verified", "CI running" or unchanged status.
